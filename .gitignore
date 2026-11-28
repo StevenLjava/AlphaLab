@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+data/*
+!data/.gitkeep
+app/_legacy_pages/
+.env
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
